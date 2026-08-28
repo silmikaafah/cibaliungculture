@@ -1,0 +1,4520 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cibaliung Culture | Merawat Tradisi, Menggerakkan Ekonomi</title>
+
+    <meta name="description"
+          content="Cibaliung Culture - Mengenal kearifan lokal, produk masyarakat, dan potensi ekonomi Desa Budaya Cibaliung.">
+
+    <style>
+        /* =========================================================
+           CIBALIUNG CULTURE
+           ========================================================= */
+
+        :root {
+            --green-dark: #244b35;
+            --green: #3f704d;
+            --green-light: #71966f;
+            --cream: #f6f0df;
+            --cream-light: #fffaf0;
+            --brown: #855c35;
+            --brown-dark: #5e3e24;
+            --gold: #c79a52;
+            --text: #29372d;
+            --muted: #6f796f;
+            --white: #ffffff;
+            --shadow: 0 15px 40px rgba(36, 75, 53, .12);
+            --radius: 24px;
+            --transition: .3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--cream-light);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        button,
+        a {
+            font-family: inherit;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 100px 7%;
+            scroll-margin-top: 80px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* =========================================================
+           NAVBAR
+           ========================================================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 250, 240, .92);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(36, 75, 53, .08);
+        }
+
+        nav {
+            max-width: 1300px;
+            margin: auto;
+            height: 78px;
+            padding: 0 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-symbol {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--green-dark);
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 22px;
+        }
+
+        .logo-text strong {
+            display: block;
+            color: var(--green-dark);
+            font-size: 17px;
+            letter-spacing: 1px;
+        }
+
+        .logo-text small {
+            color: var(--brown);
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--green-dark);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-scan {
+            padding: 10px 17px;
+            border-radius: 30px;
+            background: var(--green-dark);
+            color: white !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: none;
+            font-size: 28px;
+            color: var(--green-dark);
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .hero {
+            min-height: 100vh;
+            padding-top: 140px;
+            display: flex;
+            align-items: center;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(199,154,82,.18), transparent 30%),
+                linear-gradient(120deg, #f7f1df, #eef2e6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border: 1px solid rgba(63,112,77,.12);
+            border-radius: 50%;
+            right: -150px;
+            top: 100px;
+        }
+
+        .hero-grid {
+            max-width: 1200px;
+            width: 100%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(63,112,77,.1);
+            color: var(--green);
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .5px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 6vw, 76px);
+            line-height: 1.04;
+            color: var(--green-dark);
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--brown);
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 600px;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 23px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: var(--green-dark);
+            color: white;
+            box-shadow: 0 10px 25px rgba(36,75,53,.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: var(--green);
+        }
+
+        .btn-outline {
+            border: 1.5px solid var(--green);
+            color: var(--green-dark);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: var(--green-dark);
+            color: white;
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-photo {
+            min-height: 530px;
+            border-radius: 45% 45% 18px 18px;
+            background:
+                linear-gradient(rgba(36,75,53,.12), rgba(36,75,53,.25)),
+                url("aren.png") center/cover,
+                linear-gradient(135deg, #71966f, #855c35);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-photo::after {
+            content: "KEARIFAN LOKAL • CIBALIUNG";
+            position: absolute;
+            bottom: 25px;
+            left: 25px;
+            padding: 10px 15px;
+            border-radius: 20px;
+            background: rgba(255,250,240,.9);
+            color: var(--green-dark);
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: rgba(255,250,240,.95);
+            padding: 18px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            width: 190px;
+        }
+
+        .floating-card.one {
+            left: -35px;
+            top: 80px;
+        }
+
+        .floating-card.two {
+            right: -25px;
+            bottom: 50px;
+        }
+
+        .floating-icon {
+            font-size: 28px;
+        }
+
+        .floating-card strong {
+            display: block;
+            color: var(--green-dark);
+            margin-top: 5px;
+        }
+
+        .floating-card small {
+            color: var(--muted);
+        }
+
+        /* =========================================================
+           SECTION HEADER
+           ========================================================= */
+
+        .section-head {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 55px;
+        }
+
+        .section-label {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            color: var(--brown);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-head h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(32px, 4vw, 50px);
+            color: var(--green-dark);
+            line-height: 1.15;
+            margin-bottom: 15px;
+        }
+
+        .section-head p {
+            color: var(--muted);
+        }
+
+        /* =========================================================
+           HIGHLIGHTS
+           ========================================================= */
+
+        .highlights {
+            background: var(--green-dark);
+            padding: 35px 7%;
+        }
+
+        .highlight-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: rgba(255,255,255,.15);
+        }
+
+        .highlight {
+            background: var(--green-dark);
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            color: white;
+        }
+
+        .highlight-icon {
+            font-size: 35px;
+        }
+
+        .highlight h3 {
+            font-size: 17px;
+        }
+
+        .highlight p {
+            color: #c7d5c8;
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           ABOUT
+           ========================================================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-image {
+            height: 550px;
+            border-radius: 30px;
+            background:
+                url("desa-cibaliung.png") center/cover,
+                linear-gradient(135deg, #71966f, #c79a52);
+            position: relative;
+        }
+
+        .about-image::before {
+            content: "DESA BUDAYA CIBALIUNG";
+            position: absolute;
+            left: -15px;
+            bottom: 30px;
+            padding: 15px 20px;
+            background: var(--brown);
+            color: white;
+            border-radius: 0 20px 20px 0;
+            font-weight: 800;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .about-text h3 {
+            font-family: Georgia, serif;
+            color: var(--green-dark);
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 13px;
+            margin-top: 25px;
+        }
+
+        .value {
+            padding: 15px;
+            border-radius: 15px;
+            background: var(--cream);
+            border-left: 4px solid var(--green);
+        }
+
+        .value strong {
+            color: var(--green-dark);
+            display: block;
+            font-size: 14px;
+        }
+
+        .value span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           TIMELINE
+           ========================================================= */
+
+        .timeline-section {
+            background: var(--cream);
+        }
+
+        .timeline {
+            max-width: 850px;
+            margin: auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 22px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--green-light);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 65px;
+            margin-bottom: 45px;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 8px;
+            top: 4px;
+            width: 30px;
+            height: 30px;
+            background: var(--green-dark);
+            border: 6px solid var(--cream);
+            border-radius: 50%;
+        }
+
+        .timeline-item span {
+            color: var(--brown);
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .timeline-item h3 {
+            color: var(--green-dark);
+            margin: 5px 0;
+        }
+
+        .timeline-item p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           PRODUCTS
+           ========================================================= */
+
+        .product-filter {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .filter-btn {
+            border: 1px solid rgba(36,75,53,.2);
+            background: white;
+            color: var(--green-dark);
+            padding: 10px 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--green-dark);
+            color: white;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(36,75,53,.08);
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+        }
+
+        .product-image {
+            height: 250px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            height: 100%;
+        }
+
+        .product-image.aren {
+            background:
+                url("gula-aren.png") center/cover,
+                linear-gradient(135deg, #855c35, #c79a52);
+        }
+
+        .product-image.lahang {
+            background:
+                url("lahang.png") center/cover,
+                linear-gradient(135deg, #71966f, #c79a52);
+        }
+
+        .product-image.pangan {
+            background:
+                url("pangan-lokal.png") center/cover,
+                linear-gradient(135deg, #3f704d, #71966f);
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 7px 12px;
+            border-radius: 20px;
+            background: rgba(255,250,240,.92);
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--green-dark);
+        }
+
+        .product-body {
+            padding: 24px;
+        }
+
+        .product-body h3 {
+            color: var(--green-dark);
+            font-family: Georgia, serif;
+            font-size: 25px;
+        }
+
+        .product-body p {
+            color: var(--muted);
+            font-size: 13px;
+            margin: 10px 0 20px;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .product-link {
+            color: var(--green);
+            font-weight: 800;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           STORY
+           ========================================================= */
+
+        .story {
+            background: var(--green-dark);
+            color: white;
+        }
+
+        .story .section-label {
+            color: #d9bd7c;
+        }
+
+        .story .section-head h2 {
+            color: white;
+        }
+
+        .story .section-head p {
+            color: #c7d5c8;
+        }
+
+        .story-flow {
+            max-width: 1150px;
+            margin: auto;
+            display: flex;
+            align-items: stretch;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .story-step {
+            flex: 1;
+            min-width: 145px;
+            padding: 25px 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 20px;
+            background: rgba(255,255,255,.06);
+        }
+
+        .story-step .number {
+            width: 40px;
+            height: 40px;
+            margin: 0 auto 13px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: var(--gold);
+            color: var(--brown-dark);
+            font-weight: 900;
+        }
+
+        .story-step .emoji {
+            font-size: 30px;
+        }
+
+        .story-step h4 {
+            margin: 8px 0 3px;
+        }
+
+        .story-step p {
+            color: #c7d5c8;
+            font-size: 11px;
+        }
+
+        .story-arrow {
+            display: grid;
+            place-items: center;
+            color: var(--gold);
+            font-size: 25px;
+        }
+
+        /* =========================================================
+           DIGITAL MARKETING
+           ========================================================= */
+
+        .marketing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .marketing-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: 0 8px 30px rgba(36,75,53,.07);
+            border-top: 5px solid var(--green);
+            transition: var(--transition);
+        }
+
+        .marketing-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .marketing-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .marketing-card h3 {
+            color: var(--green-dark);
+            margin-bottom: 12px;
+        }
+
+        .marketing-card ul {
+            list-style: none;
+        }
+
+        .marketing-card li {
+            font-size: 13px;
+            color: var(--muted);
+            padding: 7px 0;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        .marketing-card li::before {
+            content: "✓";
+            color: var(--green);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* =========================================================
+           IMPACT
+           ========================================================= */
+
+        .impact {
+            background: var(--cream);
+        }
+
+        .impact-flow {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0;
+        }
+
+        .impact-box {
+            width: min(100%, 600px);
+            padding: 20px 25px;
+            border-radius: 18px;
+            background: white;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(36,75,53,.07);
+            border-left: 5px solid var(--green);
+        }
+
+        .impact-box strong {
+            color: var(--green-dark);
+        }
+
+        .impact-arrow {
+            height: 40px;
+            display: grid;
+            place-items: center;
+            color: var(--brown);
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* =========================================================
+           NEWS
+           ========================================================= */
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(36,75,53,.08);
+        }
+
+        .news-image {
+            height: 210px;
+            background:
+                linear-gradient(rgba(36,75,53,.15), rgba(36,75,53,.15)),
+                linear-gradient(135deg, #71966f, #c79a52);
+            display: grid;
+            place-items: center;
+            font-size: 55px;
+        }
+
+        .news-body {
+            padding: 23px;
+        }
+
+        .news-date {
+            color: var(--brown);
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .news-body h3 {
+            color: var(--green-dark);
+            font-family: Georgia, serif;
+            margin: 8px 0;
+        }
+
+        .news-body p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* =========================================================
+           MAP
+           ========================================================= */
+
+        .map-section {
+            background: var(--green-dark);
+        }
+
+        .map-section .section-head h2 {
+            color: white;
+        }
+
+        .map-section .section-head p {
+            color: #c7d5c8;
+        }
+
+        .map {
+            max-width: 1000px;
+            height: 500px;
+            margin: auto;
+            border-radius: 30px;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(113,150,111,.6), transparent 18%),
+                radial-gradient(circle at 75% 65%, rgba(199,154,82,.5), transparent 20%),
+                linear-gradient(135deg, #d8dfc7, #b8c7a7);
+            position: relative;
+            overflow: hidden;
+            border: 7px solid rgba(255,255,255,.08);
+        }
+
+        .map::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: .25;
+            background-image:
+                linear-gradient(45deg, transparent 45%, #6b805f 46%, transparent 47%),
+                linear-gradient(-45deg, transparent 45%, #6b805f 46%, transparent 47%);
+            background-size: 70px 70px;
+        }
+
+        .map-title {
+            position: absolute;
+            left: 25px;
+            top: 20px;
+            background: rgba(255,250,240,.95);
+            padding: 15px 20px;
+            border-radius: 17px;
+            z-index: 2;
+        }
+
+        .map-title strong {
+            color: var(--green-dark);
+        }
+
+        .map-point {
+            position: absolute;
+            z-index: 3;
+            cursor: pointer;
+        }
+
+        .map-point .pin {
+            width: 45px;
+            height: 45px;
+            border-radius: 50% 50% 50% 0;
+            background: var(--green-dark);
+            transform: rotate(-45deg);
+            display: grid;
+            place-items: center;
+            box-shadow: 0 7px 15px rgba(0,0,0,.15);
+        }
+
+        .map-point .pin span {
+            transform: rotate(45deg);
+            color: white;
+            font-size: 20px;
+        }
+
+        .map-point label {
+            display: block;
+            background: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            margin-top: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .point-one {
+            left: 25%;
+            top: 50%;
+        }
+
+        .point-two {
+            left: 55%;
+            top: 28%;
+        }
+
+        .point-three {
+            right: 18%;
+            top: 60%;
+        }
+
+        .point-four {
+            left: 65%;
+            bottom: 18%;
+        }
+
+        /* =========================================================
+           RESEARCH
+           ========================================================= */
+
+        .research-card {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            border-radius: 35px;
+            padding: 50px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .research-quote {
+            font-family: Georgia, serif;
+            color: var(--green-dark);
+            font-size: 25px;
+            line-height: 1.5;
+            margin-bottom: 35px;
+        }
+
+        .research-meta {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .research-person {
+            padding: 18px 25px;
+            background: var(--cream);
+            border-radius: 18px;
+            min-width: 220px;
+        }
+
+        .research-person strong {
+            color: var(--green-dark);
+            display: block;
+        }
+
+        .research-person span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           SCAN DISCOVER
+           ========================================================= */
+
+        .scan-banner {
+            margin-top: 60px;
+            padding: 50px;
+            border-radius: 35px;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(199,154,82,.25), transparent 30%),
+                var(--green-dark);
+            color: white;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .scan-banner h3 {
+            font-family: Georgia, serif;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .scan-banner p {
+            color: #c7d5c8;
+        }
+
+        .qr-visual {
+            width: 150px;
+            height: 150px;
+            background:
+                linear-gradient(90deg, #fff 10px, transparent 10px),
+                linear-gradient(#fff 10px, transparent 10px);
+            background-size: 25px 25px;
+            background-color: #111;
+            border: 12px solid white;
+            box-shadow: var(--shadow);
+        }
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        footer {
+            background: #173524;
+            color: white;
+            padding: 60px 7% 25px;
+        }
+
+        .footer-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        footer h3 {
+            font-family: Georgia, serif;
+            margin-bottom: 15px;
+        }
+
+        footer p,
+        footer li {
+            color: #b9c9bc;
+            font-size: 13px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 8px;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,.1);
+            text-align: center;
+            color: #8fa594;
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           MODAL
+           ========================================================= */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(13,30,20,.75);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 2000;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            width: min(900px, 100%);
+            max-height: 90vh;
+            overflow-y: auto;
+            background: var(--cream-light);
+            border-radius: 30px;
+            padding: 35px;
+            position: relative;
+            animation: modalIn .3s ease;
+        }
+
+        @keyframes modalIn {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-modal {
+            position: absolute;
+            right: 20px;
+            top: 15px;
+            border: none;
+            background: var(--green-dark);
+            color: white;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .modal-product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .modal-photo {
+            height: 350px;
+            border-radius: 25px;
+            background:
+                linear-gradient(135deg, #71966f, #855c35);
+        }
+
+        .modal h2 {
+            font-family: Georgia, serif;
+            color: var(--green-dark);
+            font-size: 38px;
+        }
+
+        .modal h4 {
+            margin-top: 18px;
+            color: var(--brown);
+        }
+
+        .modal p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           SCANNER
+           ========================================================= */
+
+        #scannerVideo {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 20px;
+            background: #111;
+        }
+
+        .scan-status {
+            padding: 15px;
+            margin-top: 15px;
+            background: var(--cream);
+            border-radius: 15px;
+            color: var(--green-dark);
+            font-size: 13px;
+        }
+
+        .scan-input {
+            width: 100%;
+            margin-top: 15px;
+            padding: 13px 16px;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            outline: none;
+        }
+
+        /* =========================================================
+           REVEAL ANIMATION
+           ========================================================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================================
+           RESPONSIVE
+           ========================================================= */
+
+        @media (max-width: 1000px) {
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            .hero-grid,
+            .about-grid {
+                gap: 40px;
+            }
+
+            .products-grid,
+            .news-grid,
+            .marketing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 800px) {
+            section {
+                padding: 75px 5%;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 78px;
+                background: var(--cream-light);
+                padding: 25px;
+                flex-direction: column;
+                align-items: flex-start;
+                display: none;
+                box-shadow: 0 15px 30px rgba(0,0,0,.08);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                font-size: 14px;
+            }
+
+            .hero {
+                padding-top: 120px;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .modal-product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-visual {
+                margin-top: 25px;
+            }
+
+            .hero-photo {
+                min-height: 400px;
+            }
+
+            .floating-card.one {
+                left: 10px;
+            }
+
+            .floating-card.two {
+                right: 10px;
+            }
+
+            .highlight-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                height: 400px;
+            }
+
+            .story-flow {
+                flex-direction: column;
+            }
+
+            .story-arrow {
+                transform: rotate(90deg);
+            }
+
+            .scan-banner {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .qr-visual {
+                margin: auto;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .products-grid,
+            .news-grid,
+            .marketing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .values {
+                grid-template-columns: 1fr;
+            }
+
+            .research-card {
+                padding: 30px 20px;
+            }
+
+            .research-quote {
+                font-size: 20px;
+            }
+
+            .map {
+                height: 400px;
+            }
+
+            .point-four {
+                display: none;
+            }
+        }
+    </style>
+<style>
+
+/* =========================================================
+   FITUR TAMBAHAN CIBALIUNG CULTURE
+   CSS TERISOLASI AGAR TIDAK BENTROK DENGAN WEBSITE UTAMA
+   ========================================================= */
+
+.aren-process-section{
+    background:#f8f4e9;
+    color:#304b32;
+}
+
+.aren-heading{
+    max-width:760px;
+    margin:0 auto 65px;
+    text-align:center;
+}
+
+.aren-heading .section-label{
+    display:inline-block;
+    color:#9a6b36;
+    letter-spacing:3px;
+}
+
+.aren-heading h2{
+    color:#27452d;
+}
+
+.aren-heading h2 span,
+.process-title h3 span,
+.marketplace-text h2 span{
+    color:#a66b32;
+    font-style:italic;
+}
+
+.aren-heading p{
+    color:#667365;
+}
+
+.aren-story-card{
+    max-width:1180px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:#fff;
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 25px 70px rgba(58,70,44,.12);
+}
+
+.aren-story-image{
+    position:relative;
+    min-height:500px;
+}
+
+.aren-story-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.aren-story-image .image-caption{
+    position:absolute;
+    left:25px;
+    bottom:25px;
+    background:rgba(255,255,255,.92);
+    padding:13px 20px;
+    border-radius:50px;
+    color:#304b32;
+    font-size:13px;
+    font-weight:600;
+}
+
+.aren-story-content{
+    padding:65px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.aren-story-content .story-number{
+    color:#b17a3c;
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:3px;
+}
+
+.aren-story-content h3{
+    color:#294b30;
+    font-size:38px;
+    line-height:1.15;
+    margin:15px 0 25px;
+}
+
+.aren-story-content p{
+    color:#687368;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.aren-story-content .story-button{
+    width:fit-content;
+    margin-top:20px;
+    padding:14px 22px;
+    border-radius:50px;
+    background:#315a37;
+    color:#fff;
+    font-weight:700;
+    transition:.3s;
+}
+
+.aren-story-content .story-button:hover{
+    background:#a66b32;
+    transform:translateY(-3px);
+}
+
+.process-title{
+    max-width:800px;
+    margin:110px auto 60px;
+    text-align:center;
+}
+
+.process-title h3{
+    color:#294b30;
+    font-size:42px;
+}
+
+.process-timeline{
+    max-width:1050px;
+    margin:auto;
+    position:relative;
+}
+
+.process-timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    bottom:0;
+    width:2px;
+    background:#d9c9aa;
+    transform:translateX(-50%);
+}
+
+.process-item{
+    display:grid;
+    grid-template-columns:1fr 70px 1fr;
+    align-items:center;
+    margin-bottom:80px;
+    position:relative;
+}
+
+.process-number{
+    grid-column:2;
+    grid-row:1;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#315a37;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:800;
+    font-size:14px;
+    border:7px solid #f8f4e9;
+    z-index:2;
+}
+
+.process-photo{
+    grid-column:1;
+    grid-row:1;
+    padding-right:35px;
+}
+
+.process-photo img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.process-info{
+    grid-column:3;
+    grid-row:1;
+    padding-left:35px;
+}
+
+.process-item.reverse .process-photo{
+    grid-column:3;
+    padding:0 0 0 35px;
+}
+
+.process-item.reverse .process-info{
+    grid-column:1;
+    padding:0 35px 0 0;
+    text-align:right;
+}
+
+.process-tag{
+    font-size:11px;
+    letter-spacing:2px;
+    font-weight:800;
+    color:#a66b32;
+}
+
+.process-info h4{
+    color:#294b30;
+    font-size:28px;
+    margin:10px 0;
+}
+
+.process-info p{
+    color:#687368;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.process-detail{
+    display:inline-flex;
+    gap:8px;
+    align-items:center;
+    margin-top:10px;
+    padding:8px 14px;
+    background:#fff;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.aren-quote{
+    max-width:850px;
+    margin:100px auto 0;
+    text-align:center;
+}
+
+.aren-quote .quote-icon{
+    font-family:Georgia,serif;
+    font-size:90px;
+    color:#b17a3c;
+    height:55px;
+}
+
+.aren-quote p{
+    font-family:Georgia,serif;
+    font-size:27px;
+    line-height:1.5;
+    color:#365139;
+    font-style:italic;
+}
+
+.aren-quote span{
+    font-size:13px;
+    color:#8a9287;
+}
+
+
+/* FESTIVAL */
+
+.festival-section{
+    background:#29482f;
+    color:#fff;
+}
+
+.festival-heading h2{
+    color:#fff;
+}
+
+.festival-heading p{
+    color:#d0d8cf;
+}
+
+.festival-heading .section-label{
+    color:#d6b273;
+}
+
+.festival-feature{
+    max-width:1180px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    background:#365b3c;
+    border-radius:35px;
+    overflow:hidden;
+}
+
+.festival-image{
+    position:relative;
+    min-height:480px;
+}
+
+.festival-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.festival-badge{
+    position:absolute;
+    left:25px;
+    bottom:25px;
+    background:#f0dfb9;
+    color:#29482f;
+    padding:18px 25px;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.festival-badge strong{
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+.festival-badge span{
+    font-size:22px;
+    font-weight:800;
+}
+
+.festival-content{
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.festival-label{
+    color:#d6b273;
+    letter-spacing:3px;
+    font-size:11px;
+    font-weight:800;
+}
+
+.festival-content h3{
+    font-size:45px;
+    margin:15px 0 20px;
+}
+
+.festival-content p{
+    color:#d2dbd3;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.festival-meta{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.festival-meta div{
+    background:rgba(255,255,255,.08);
+    padding:10px 14px;
+    border-radius:30px;
+    display:flex;
+    gap:7px;
+    align-items:center;
+    font-size:11px;
+}
+
+.event-grid{
+    max-width:1180px;
+    margin:60px auto 0;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.event-card{
+    background:#fff;
+    color:#29482f;
+    border-radius:25px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.2);
+}
+
+.event-image{
+    height:210px;
+    overflow:hidden;
+}
+
+.event-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.event-card:hover .event-image img{
+    transform:scale(1.06);
+}
+
+.event-content{
+    padding:25px;
+}
+
+.event-content > span{
+    font-size:10px;
+    color:#a66b32;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.event-content h4{
+    font-size:22px;
+    margin:10px 0;
+}
+
+.event-content p{
+    color:#768077;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.event-link{
+    display:inline-block;
+    margin-top:10px;
+    color:#315a37;
+    font-size:13px;
+    font-weight:800;
+}
+
+
+/* MARKETPLACE - SENGAJA TIDAK MEMAKAI .product-card/.product-image */
+
+.marketplace-section{
+    background:#f2e6ce;
+}
+
+.marketplace-container{
+    max-width:1180px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:80px;
+}
+
+.marketplace-text h2{
+    font-size:clamp(38px,5vw,60px);
+    line-height:1.05;
+    color:#29482f;
+    margin:15px 0 25px;
+}
+
+.marketplace-text > p{
+    color:#687368;
+    line-height:1.8;
+    max-width:650px;
+}
+
+.marketplace-flow{
+    display:flex;
+    align-items:center;
+    margin:35px 0;
+}
+
+.marketplace-section .flow-item{
+    display:flex;
+    flex-direction:column;
+    min-width:95px;
+}
+
+.marketplace-section .flow-item span{
+    font-size:11px;
+    color:#a66b32;
+    font-weight:800;
+}
+
+.marketplace-section .flow-item strong{
+    color:#29482f;
+    margin-top:4px;
+}
+
+.marketplace-section .flow-item small{
+    color:#858c84;
+    margin-top:3px;
+}
+
+.marketplace-section .flow-line{
+    width:45px;
+    height:1px;
+    background:#b9a98e;
+    margin:0 10px;
+}
+
+.marketplace-button{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:17px 25px;
+    border-radius:50px;
+    background:#315a37;
+    color:#fff;
+    font-weight:700;
+    transition:.3s;
+}
+
+.marketplace-button:hover{
+    background:#a66b32;
+    transform:translateY(-4px);
+}
+
+.marketplace-visual{
+    position:relative;
+    min-height:500px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.marketplace-visual .market-circle{
+    position:absolute;
+    border-radius:50%;
+}
+
+.marketplace-visual .circle-one{
+    width:420px;
+    height:420px;
+    background:#dfc998;
+}
+
+.marketplace-visual .circle-two{
+    width:300px;
+    height:300px;
+    border:1px solid rgba(49,90,55,.3);
+}
+
+.marketplace-product-card{
+    position:relative;
+    width:300px;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 30px 60px rgba(52,64,45,.2);
+    transform:rotate(3deg);
+    transition:.4s;
+    z-index:2;
+}
+
+.marketplace-product-card:hover{
+    transform:rotate(0deg) translateY(-10px);
+}
+
+.marketplace-product-image{
+    height:280px;
+}
+
+.marketplace-product-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.marketplace-product-info{
+    padding:22px;
+}
+
+.marketplace-product-info > span{
+    color:#a66b32;
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.marketplace-product-info h3{
+    color:#29482f;
+    font-size:25px;
+    margin:7px 0 2px;
+}
+
+.marketplace-product-info p{
+    color:#899087;
+    font-size:12px;
+}
+
+.marketplace-product-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+    font-size:11px;
+    color:#315a37;
+}
+
+
+/* FINAL CTA */
+
+.final-cta{
+    position:relative;
+    padding:100px 7%;
+    text-align:center;
+    background:#e8d9b9;
+    overflow:hidden;
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+}
+
+.cta-content > span{
+    color:#a66b32;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:4px;
+}
+
+.cta-content h2{
+    color:#29482f;
+    font-size:clamp(40px,6vw,70px);
+    line-height:1.05;
+    margin:18px 0;
+}
+
+.cta-content p{
+    color:#687368;
+}
+
+.cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.cta-buttons a{
+    padding:15px 25px;
+    border-radius:50px;
+    background:#315a37;
+    color:#fff;
+    font-weight:700;
+    transition:.3s;
+}
+
+.cta-buttons a:hover{
+    transform:translateY(-4px);
+}
+
+.cta-buttons .cta-outline{
+    background:transparent;
+    color:#315a37;
+    border:1px solid #315a37;
+}
+
+.cta-decoration{
+    position:absolute;
+    font-size:120px;
+    opacity:.15;
+}
+
+.cta-left{left:5%;bottom:-20px;}
+.cta-right{right:5%;top:-20px;}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    .aren-story-card,
+    .festival-feature,
+    .marketplace-container{
+        grid-template-columns:1fr;
+    }
+
+    .aren-story-image,
+    .festival-image{
+        min-height:350px;
+    }
+
+    .event-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .process-timeline::before{
+        display:none;
+    }
+
+    .process-item,
+    .process-item.reverse{
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+        gap:20px;
+    }
+
+    .process-number{
+        align-self:flex-start;
+    }
+
+    .process-photo,
+    .process-item.reverse .process-photo{
+        padding:0;
+    }
+
+    .process-info,
+    .process-item.reverse .process-info{
+        padding:0;
+        text-align:left;
+    }
+
+    .marketplace-visual{
+        min-height:430px;
+    }
+}
+
+@media(max-width:600px){
+    .aren-process-section,
+    .festival-section,
+    .marketplace-section,
+    .final-cta{
+        padding:75px 5%;
+    }
+
+    .aren-story-content,
+    .festival-content{
+        padding:35px 25px;
+    }
+
+    .aren-story-content h3{
+        font-size:30px;
+    }
+
+    .process-title h3{
+        font-size:32px;
+    }
+
+    .event-grid{
+        grid-template-columns:1fr;
+    }
+
+    .marketplace-flow{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .marketplace-section .flow-line{
+        width:1px;
+        height:25px;
+        margin-left:10px;
+    }
+
+    .marketplace-visual{
+        min-height:360px;
+    }
+
+    .marketplace-visual .circle-one{
+        width:300px;
+        height:300px;
+    }
+
+    .marketplace-visual .circle-two{
+        width:230px;
+        height:230px;
+    }
+
+    .marketplace-product-card{
+        width:260px;
+    }
+
+    .marketplace-product-image{
+        height:230px;
+    }
+
+    .cta-decoration{
+        display:none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+
+<header>
+    <nav>
+        <a href="#beranda" class="logo">
+            <div class="logo-symbol">🌾</div>
+            <div class="logo-text">
+                <strong>CIBALIUNG CULTURE</strong>
+                <small>MERAWAT TRADISI • MENGGERAKKAN EKONOMI</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Desa</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kearifan">Kearifan Lokal</a></li>
+            <li><a href="#proses-gula-aren">Proses Aren</a></li>
+            <li><a href="#kegiatan">Festival</a></li>
+            <li><a href="#marketplace">Marketplace</a></li>
+            <li><a href="#marketing">Digital Marketing</a></li>
+            <li><a href="#dampak">Dampak</a></li>
+            <li><a href="#berita">Berita</a></li>
+            <li><a href="#jelajah">Jelajahi</a></li>
+            <li><a href="#penelitian">Penelitian</a></li>
+            <li>
+                <a href="#" class="nav-scan" onclick="openScanner(event)">
+                    📷 Scan
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- =========================================================
+     BERANDA
+     ========================================================= -->
+
+<section class="hero" id="beranda">
+    <div class="hero-grid">
+
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">
+                🌿 DESA BUDAYA CIBALIUNG
+            </div>
+
+            <h1>
+                Selamat Datang di
+                <span>Desa Budaya Cibaliung</span>
+            </h1>
+
+            <p>
+                Menjelajah kearifan lokal, mengenal produk masyarakat,
+                dan mendukung ekonomi desa melalui kekuatan budaya
+                dan teknologi digital.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#jelajah" class="btn btn-primary">
+                    Jelajahi Desa →
+                </a>
+
+                <a href="#produk" class="btn btn-outline">
+                    Lihat Produk
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+            <div class="hero-photo"></div>
+
+            <div class="floating-card one">
+                <div class="floating-icon">🌴</div>
+                <strong>Potensi Aren</strong>
+                <small>Nira • Gula Aren • Lahang</small>
+            </div>
+
+            <div class="floating-card two">
+                <div class="floating-icon">🌾</div>
+                <strong>Pangan Lokal</strong>
+                <small>Hasil pertanian masyarakat</small>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================================================
+     HIGHLIGHT
+     ========================================================= -->
+
+<div class="highlights">
+
+    <div class="highlight-grid">
+
+        <div class="highlight">
+            <div class="highlight-icon">🌴</div>
+            <div>
+                <h3>Potensi Aren</h3>
+                <p>Nira, gula aren, dan lahang</p>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-icon">🌾</div>
+            <div>
+                <h3>Pangan Lokal</h3>
+                <p>Hasil pertanian masyarakat</p>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-icon">🎭</div>
+            <div>
+                <h3>Kearifan Budaya</h3>
+                <p>Tradisi dan nilai masyarakat</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     TENTANG DESA
+     ========================================================= -->
+
+<section id="tentang">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image reveal"></div>
+
+            <div class="about-text reveal">
+
+                <div class="section-label">
+                    Tentang Desa
+                </div>
+
+                <h3>
+                    Desa yang Menjaga Tradisi,
+                    Sambil Melangkah ke Masa Depan
+                </h3>
+
+                <p>
+                    Desa Budaya Cibaliung memiliki kehidupan masyarakat
+                    yang erat dengan pertanian, pengolahan hasil alam,
+                    tradisi, serta aktivitas sosial masyarakat.
+                </p>
+
+                <p>
+                    Website ini menjadi ruang digital untuk memperkenalkan
+                    potensi tersebut sekaligus membantu masyarakat
+                    memperluas jangkauan pemasaran produk lokal.
+                </p>
+
+                <div class="values">
+
+                    <div class="value">
+                        <strong>🌱 Pertanian</strong>
+                        <span>Menjadi bagian penting kehidupan masyarakat.</span>
+                    </div>
+
+                    <div class="value">
+                        <strong>🌴 Aren</strong>
+                        <span>Potensi nira yang diolah secara tradisional.</span>
+                    </div>
+
+                    <div class="value">
+                        <strong>🎭 Tradisi</strong>
+                        <span>Nilai budaya yang diwariskan antargenerasi.</span>
+                    </div>
+
+                    <div class="value">
+                        <strong>🤝 Gotong Royong</strong>
+                        <span>Nilai sosial dalam kehidupan masyarakat.</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TIMELINE
+     ========================================================= -->
+
+<section class="timeline-section">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+            <div class="section-label">Cerita Desa</div>
+            <h2>Perjalanan Kearifan Lokal Cibaliung</h2>
+            <p>
+                Mengenal desa bukan hanya melalui data,
+                tetapi melalui cerita kehidupan masyarakat.
+            </p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <span>01 • KEHIDUPAN</span>
+                <h3>Bertani dan Mengelola Alam</h3>
+                <p>
+                    Masyarakat memanfaatkan potensi alam
+                    sebagai bagian dari kehidupan sehari-hari.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <span>02 • TRADISI</span>
+                <h3>Pengetahuan yang Diwariskan</h3>
+                <p>
+                    Pengetahuan mengenai pengolahan hasil alam
+                    terus diwariskan dari generasi ke generasi.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <span>03 • PRODUK</span>
+                <h3>Nira Menjadi Produk Lokal</h3>
+                <p>
+                    Nira aren diolah menjadi gula aren,
+                    lahang, dan berbagai produk masyarakat.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <span>04 • DIGITAL</span>
+                <h3>Tradisi Masuk ke Dunia Digital</h3>
+                <p>
+                    Teknologi digunakan untuk memperkenalkan
+                    produk sekaligus cerita budaya kepada pasar yang lebih luas.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PRODUK
+     ========================================================= -->
+
+<section id="produk">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Produk Lokal
+            </div>
+
+            <h2>
+                Dari Desa untuk Dunia
+            </h2>
+
+            <p>
+                Setiap produk bukan hanya memiliki nilai ekonomi,
+                tetapi juga menyimpan cerita kehidupan masyarakat.
+            </p>
+
+        </div>
+
+        <div class="product-filter">
+
+            <button class="filter-btn active" data-filter="all">
+                Semua
+            </button>
+
+            <button class="filter-btn" data-filter="aren">
+                Aren
+            </button>
+
+            <button class="filter-btn" data-filter="pangan">
+                Pangan
+            </button>
+
+        </div>
+
+
+        <div class="products-grid">
+
+            <!-- GULA AREN -->
+
+            <article class="product-card reveal" data-category="aren">
+
+                <div class="product-image aren">
+                    <span class="product-tag">PRODUK UNGGULAN</span>
+                </div>
+
+                <div class="product-body">
+
+                    <h3>Gula Aren</h3>
+
+                    <p>
+                        Produk olahan nira aren yang dibuat
+                        melalui proses tradisional masyarakat lokal.
+                    </p>
+
+                    <div class="product-footer">
+
+                        <span class="product-link"
+                              onclick="openProduct('gula')">
+                            Lihat Produk →
+                        </span>
+
+                        <span>🌴</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- LAHANG -->
+
+            <article class="product-card reveal" data-category="aren">
+
+                <div class="product-image lahang">
+                    <span class="product-tag">MINUMAN TRADISIONAL</span>
+                </div>
+
+                <div class="product-body">
+
+                    <h3>Lahang</h3>
+
+                    <p>
+                        Minuman tradisional berbahan dasar
+                        nira aren yang menjadi bagian dari kehidupan masyarakat.
+                    </p>
+
+                    <div class="product-footer">
+
+                        <span class="product-link"
+                              onclick="openProduct('lahang')">
+                            Lihat Produk →
+                        </span>
+
+                        <span>🥤</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PANGAN -->
+
+            <article class="product-card reveal" data-category="pangan">
+
+                <div class="product-image pangan">
+                    <span class="product-tag">PANGAN LOKAL</span>
+                </div>
+
+                <div class="product-body">
+
+                    <h3>Pangan Lokal</h3>
+
+                    <p>
+                        Berbagai hasil pertanian dan produk
+                        masyarakat Desa Budaya Cibaliung.
+                    </p>
+
+                    <div class="product-footer">
+
+                        <span class="product-link"
+                              onclick="openProduct('pangan')">
+                            Lihat Produk →
+                        </span>
+
+                        <span>🌾</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     KEARIFAN LOKAL
+     ========================================================= -->
+
+<section class="story" id="kearifan">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Cerita Kearifan Lokal
+            </div>
+
+            <h2>
+                Dari Nira Menjadi Identitas
+            </h2>
+
+            <p>
+                Sebuah produk dapat menjadi jendela untuk
+                mengenal kehidupan masyarakat di baliknya.
+            </p>
+
+        </div>
+
+
+        <div class="story-flow">
+
+            <div class="story-step reveal">
+                <div class="number">1</div>
+                <div class="emoji">🌴</div>
+                <h4>Pohon Aren</h4>
+                <p>
+                    Potensi alam yang menjadi bagian
+                    kehidupan masyarakat.
+                </p>
+            </div>
+
+            <div class="story-arrow">→</div>
+
+            <div class="story-step reveal">
+                <div class="number">2</div>
+                <div class="emoji">🪣</div>
+                <h4>Penyadapan Nira</h4>
+                <p>
+                    Proses pengambilan nira
+                    secara tradisional.
+                </p>
+            </div>
+
+            <div class="story-arrow">→</div>
+
+            <div class="story-step reveal">
+                <div class="number">3</div>
+                <div class="emoji">🔥</div>
+                <h4>Pengolahan</h4>
+                <p>
+                    Nira diolah menjadi produk
+                    yang memiliki nilai ekonomi.
+                </p>
+            </div>
+
+            <div class="story-arrow">→</div>
+
+            <div class="story-step reveal">
+                <div class="number">4</div>
+                <div class="emoji">🍯</div>
+                <h4>Gula Aren</h4>
+                <p>
+                    Produk lokal yang membawa
+                    cerita dari masyarakat.
+                </p>
+            </div>
+
+            <div class="story-arrow">→</div>
+
+            <div class="story-step reveal">
+                <div class="number">5</div>
+                <div class="emoji">📱</div>
+                <h4>Digital Marketing</h4>
+                <p>
+                    Cerita dan produk diperkenalkan
+                    ke pasar yang lebih luas.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DIGITAL MARKETING
+     ========================================================= -->
+
+<section id="marketing">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Strategi Digital Marketing
+            </div>
+
+            <h2>
+                Membawa Cerita Desa ke Dunia Digital
+            </h2>
+
+            <p>
+                Digital marketing bukan hanya menjual produk,
+                tetapi juga memperkenalkan identitas dan budaya.
+            </p>
+
+        </div>
+
+
+        <div class="marketing-grid">
+
+            <div class="marketing-card reveal">
+
+                <div class="marketing-icon">📸</div>
+
+                <h3>Instagram</h3>
+
+                <ul>
+                    <li>Konten edukasi budaya</li>
+                    <li>Video proses produksi</li>
+                    <li>Storytelling produk</li>
+                    <li>Testimoni</li>
+                    <li>Promosi event</li>
+                </ul>
+
+            </div>
+
+
+            <div class="marketing-card reveal">
+
+                <div class="marketing-icon">🛒</div>
+
+                <h3>Marketplace</h3>
+
+                <ul>
+                    <li>Katalog produk</li>
+                    <li>Informasi harga</li>
+                    <li>Foto produk</li>
+                    <li>Cara pemesanan</li>
+                    <li>Kontak penjual</li>
+                </ul>
+
+            </div>
+
+
+            <div class="marketing-card reveal">
+
+                <div class="marketing-icon">🎬</div>
+
+                <h3>Konten Video</h3>
+
+                <ul>
+                    <li>Sehari Bersama Petani Aren</li>
+                    <li>Dari Nira Menjadi Gula Aren</li>
+                    <li>Mengenal Desa Budaya Cibaliung</li>
+                    <li>Dokumentasi budaya</li>
+                    <li>Wawancara masyarakat</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DAMPAK EKONOMI
+     ========================================================= -->
+
+<section class="impact" id="dampak">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Dampak untuk Masyarakat
+            </div>
+
+            <h2>
+                Dari Digital Menuju Penguatan Ekonomi
+            </h2>
+
+            <p>
+                Website ini menggambarkan hubungan antara
+                digital marketing, produk lokal, ekonomi,
+                dan pelestarian kearifan lokal.
+            </p>
+
+        </div>
+
+
+        <div class="impact-flow">
+
+            <div class="impact-box reveal">
+                <strong>📱 DIGITAL MARKETING</strong>
+            </div>
+
+            <div class="impact-arrow">↓</div>
+
+            <div class="impact-box reveal">
+                <strong>🌐 Jangkauan Promosi Lebih Luas</strong>
+            </div>
+
+            <div class="impact-arrow">↓</div>
+
+            <div class="impact-box reveal">
+                <strong>👀 Produk Lokal Lebih Dikenal</strong>
+            </div>
+
+            <div class="impact-arrow">↓</div>
+
+            <div class="impact-box reveal">
+                <strong>🛍️ Peluang Penjualan Meningkat</strong>
+            </div>
+
+            <div class="impact-arrow">↓</div>
+
+            <div class="impact-box reveal">
+                <strong>💰 Ekonomi Masyarakat Menguat</strong>
+            </div>
+
+            <div class="impact-arrow">↓</div>
+
+            <div class="impact-box reveal">
+                <strong>🌿 Kearifan Lokal Tetap Terjaga</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BERITA & KEGIATAN
+     ========================================================= -->
+
+<section id="berita">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Berita & Kegiatan
+            </div>
+
+            <h2>
+                Cerita yang Terus Bergerak
+            </h2>
+
+            <p>
+                Dokumentasi kegiatan masyarakat, produksi,
+                budaya, penelitian, dan event desa.
+            </p>
+
+        </div>
+
+
+        <div class="news-grid">
+
+            <article class="news-card reveal">
+
+                <div class="news-image">
+                    🌴
+                </div>
+
+                <div class="news-body">
+
+                    <span class="news-date">
+                        KEGIATAN MASYARAKAT
+                    </span>
+
+                    <h3>
+                        Mengenal Proses Pengolahan Nira Aren
+                    </h3>
+
+                    <p>
+                        Dokumentasi proses masyarakat dalam
+                        mengolah nira menjadi produk lokal.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="news-card reveal">
+
+                <div class="news-image">
+                    🎭
+                </div>
+
+                <div class="news-body">
+
+                    <span class="news-date">
+                        KEGIATAN BUDAYA
+                    </span>
+
+                    <h3>
+                        Merawat Tradisi dan Kesenian Lokal
+                    </h3>
+
+                    <p>
+                        Cerita mengenai tradisi dan aktivitas
+                        budaya masyarakat Cibaliung.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="news-card reveal">
+
+                <div class="news-image">
+                    📚
+                </div>
+
+                <div class="news-body">
+
+                    <span class="news-date">
+                        PENELITIAN
+                    </span>
+
+                    <h3>
+                        Digital Marketing Berbasis Kearifan Lokal
+                    </h3>
+
+                    <p>
+                        Dokumentasi kegiatan penelitian dan
+                        pengembangan strategi digital marketing.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     CIBALIUNG CULTURE
+     SECTION: PROSES GULA AREN
+     ========================================================= -->
+
+<section class="aren-process-section" id="proses-gula-aren">
+
+    <div class="section-head aren-heading">
+        <span class="section-label">DARI NIRA MENJADI RASA</span>
+
+        <h2>
+            Proses Pembuatan
+            <span>Gula Aren</span>
+        </h2>
+
+        <p>
+            Di balik manisnya gula aren terdapat proses tradisional,
+            ketekunan, dan keterampilan masyarakat Cibaliung yang
+            diwariskan dari generasi ke generasi.
+        </p>
+    </div>
+
+    <!-- STORY HERO -->
+    <div class="aren-story-card">
+
+        <div class="aren-story-image">
+            <img
+                src="prosesgulaaren.png"
+                alt="Proses pembuatan gula aren Cibaliung"
+            >
+
+            <div class="image-caption">
+                <span>🌿</span>
+                Tradisi yang tetap hidup
+            </div>
+        </div>
+
+        <div class="aren-story-content">
+
+            <span class="story-number">01</span>
+
+            <h3>
+                Dari Pohon Aren
+                <br>
+                Menjadi Gula Pilihan
+            </h3>
+
+            <p>
+                Setiap keping gula aren Aren Musang melewati proses
+                panjang yang dilakukan secara tradisional. Air nira
+                dikumpulkan, dimasak, diaduk hingga mengental, kemudian
+                dicetak menggunakan batok kelapa.
+            </p>
+
+            <p>
+                Proses sederhana ini menyimpan pengetahuan lokal dan
+                keterampilan masyarakat yang menjadi bagian penting
+                dari identitas budaya Cibaliung.
+            </p>
+
+            <a href="#tahapan-aren" class="story-button">
+                Jelajahi Proses
+                <span>↓</span>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         TIMELINE PROSES
+         ===================================================== -->
+
+    <div class="process-title" id="tahapan-aren">
+
+        <span class="section-label">TAHAPAN TRADISIONAL</span>
+
+        <h3>
+            Perjalanan Nira Menjadi
+            <span>Gula Aren</span>
+        </h3>
+
+    </div>
+
+
+    <div class="process-timeline">
+
+        <!-- STEP 1 -->
+        <div class="process-item">
+
+            <div class="process-number">
+                01
+            </div>
+
+            <div class="process-photo">
+                <img
+                    src="lodongnira.png"
+                    alt="Pengambilan air nira menggunakan lodong"
+                >
+            </div>
+
+            <div class="process-info">
+
+                <span class="process-tag">
+                    PENGAMBILAN NIRA
+                </span>
+
+                <h4>
+                    Menampung Air Nira
+                </h4>
+
+                <p>
+                    Air nira diambil dari pohon aren dan ditampung
+                    menggunakan <strong>lodong</strong>, wadah tradisional
+                    yang menjadi bagian dari proses pengolahan gula aren.
+                </p>
+
+                <div class="process-detail">
+                    <span>🌴</span>
+                    <span>Pohon Aren</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STEP 2 -->
+        <div class="process-item reverse">
+
+            <div class="process-number">
+                02
+            </div>
+
+            <div class="process-photo">
+                <img
+                    src="pemasakannira.png"
+                    alt="Pemasakan air nira"
+                >
+            </div>
+
+            <div class="process-info">
+
+                <span class="process-tag">
+                    PEMASAKAN
+                </span>
+
+                <h4>
+                    Memasak Air Nira
+                </h4>
+
+                <p>
+                    Nira kemudian dimasak dalam waktu tertentu hingga
+                    kandungan air berkurang dan teksturnya mulai berubah
+                    menjadi lebih kental.
+                </p>
+
+                <div class="process-detail">
+                    <span>🔥</span>
+                    <span>Api & Tungku Tradisional</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STEP 3 -->
+        <div class="process-item">
+
+            <div class="process-number">
+                03
+            </div>
+
+            <div class="process-photo">
+                <img
+                    src="pengadukangula.png"
+                    alt="Pengadukan gula aren"
+                >
+            </div>
+
+            <div class="process-info">
+
+                <span class="process-tag">
+                    PENGADUKAN
+                </span>
+
+                <h4>
+                    Mengaduk Hingga Mengental
+                </h4>
+
+                <p>
+                    Setelah proses pemasakan, nira terus diaduk hingga
+                    mencapai tingkat kekentalan yang sesuai. Tahapan ini
+                    membutuhkan ketelitian dan pengalaman.
+                </p>
+
+                <div class="process-detail">
+                    <span>🥄</span>
+                    <span>Keterampilan Pengrajin</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STEP 4 -->
+        <div class="process-item reverse">
+
+            <div class="process-number">
+                04
+            </div>
+
+            <div class="process-photo">
+                <img
+                    src="pencetakan-batok.png"
+                    alt="Pencetakan gula aren menggunakan batok kelapa"
+                >
+            </div>
+
+            <div class="process-info">
+
+                <span class="process-tag">
+                    PENCETAKAN
+                </span>
+
+                <h4>
+                    Dicetak Menggunakan Batok Kelapa
+                </h4>
+
+                <p>
+                    Nira yang telah mengental kemudian dituangkan ke dalam
+                    cetakan tradisional menggunakan batok kelapa hingga
+                    membentuk gula aren yang khas.
+                </p>
+
+                <div class="process-detail">
+                    <span>🥥</span>
+                    <span>Batok Kelapa</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- QUOTE -->
+    <div class="aren-quote">
+
+        <div class="quote-icon">
+            “
+        </div>
+
+        <p>
+            “Setiap keping gula aren bukan hanya menghadirkan rasa manis,
+            tetapi juga menyimpan cerita, keterampilan, dan tradisi
+            masyarakat Cibaliung.”
+        </p>
+
+        <span>
+            — Cerita dari Desa Budaya Cibaliung
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SECTION: KEGIATAN & FESTIVAL
+     ========================================================= -->
+
+<section class="festival-section" id="kegiatan">
+
+    <div class="section-head festival-heading">
+
+        <span class="section-label">
+            HIDUP DALAM TRADISI
+        </span>
+
+        <h2>
+            Kegiatan & <span>Festival</span>
+        </h2>
+
+        <p>
+            Budaya tidak hanya diwariskan, tetapi juga dirayakan.
+            Berbagai kegiatan Desa Budaya menjadi ruang bertemunya
+            masyarakat, tradisi, dan produk lokal Cibaliung.
+        </p>
+
+    </div>
+
+
+    <!-- FEATURE FESTIVAL -->
+
+    <div class="festival-feature">
+
+        <div class="festival-image">
+
+            <img
+                src="festival-aren-musang.png"
+                alt="Festival Aren Musang Cibaliung"
+            >
+
+            <div class="festival-badge">
+                <strong>FESTIVAL</strong>
+                <span>AREN MUSANG</span>
+            </div>
+
+        </div>
+
+
+        <div class="festival-content">
+
+            <span class="festival-label">
+                EVENT BUDAYA
+            </span>
+
+            <h3>
+                Festival Aren Musang
+            </h3>
+
+            <p>
+                Festival Aren Musang menjadi ruang untuk memperkenalkan
+                kekayaan budaya dan produk lokal Cibaliung kepada
+                masyarakat yang lebih luas.
+            </p>
+
+            <p>
+                Melalui festival, pengunjung dapat mengenal proses
+                pengolahan gula aren, menikmati produk lokal, serta
+                menyaksikan aktivitas budaya masyarakat.
+            </p>
+
+            <div class="festival-meta">
+
+                <div>
+                    <span>📍</span>
+                    <strong>Cibaliung</strong>
+                </div>
+
+                <div>
+                    <span>🌾</span>
+                    <strong>Desa Budaya</strong>
+                </div>
+
+                <div>
+                    <span>🍯</span>
+                    <strong>Produk Lokal</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- EVENT CARDS -->
+
+    <div class="event-grid">
+
+        <article class="event-card">
+
+            <div class="event-image">
+                <img
+                    src="kegiatan-budaya.jpg"
+                    alt="Kegiatan budaya Cibaliung"
+                >
+            </div>
+
+            <div class="event-content">
+
+                <span>Kegiatan Desa Budaya</span>
+
+                <h4>
+                    Merawat Tradisi Bersama
+                </h4>
+
+                <p>
+                    Berbagai kegiatan masyarakat menjadi bagian dari
+                    upaya menjaga budaya lokal Cibaliung.
+                </p>
+
+                <a href="#" class="event-link">
+                    Lihat Kegiatan →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <article class="event-card">
+
+            <div class="event-image">
+                <img
+                    src="pameran-produk-aren.jpg"
+                    alt="Pameran produk gula aren"
+                >
+            </div>
+
+            <div class="event-content">
+
+                <span>Produk Lokal</span>
+
+                <h4>
+                    Pameran Produk Aren
+                </h4>
+
+                <p>
+                    Produk masyarakat diperkenalkan melalui kegiatan
+                    budaya dan pameran lokal.
+                </p>
+
+                <a href="#" class="event-link">
+                    Lihat Produk →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <article class="event-card">
+
+            <div class="event-image">
+                <img
+                    src="aktivitas-masyarakat.jpg"
+                    alt="Aktivitas masyarakat Cibaliung"
+                >
+            </div>
+
+            <div class="event-content">
+
+                <span>Aktivitas Masyarakat</span>
+
+                <h4>
+                    Cerita dari Cibaliung
+                </h4>
+
+                <p>
+                    Mengenal lebih dekat kehidupan dan aktivitas
+                    masyarakat Desa Budaya Cibaliung.
+                </p>
+
+                <a href="#" class="event-link">
+                    Baca Cerita →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SECTION: MARKETPLACE
+     ========================================================= -->
+
+<section class="marketplace-section" id="marketplace">
+
+    <div class="marketplace-container">
+
+        <div class="marketplace-text">
+
+            <span class="section-label">
+                DUKUNG PRODUK LOKAL
+            </span>
+
+            <h2>
+                Bawa Cerita Cibaliung
+                <span>ke Rumahmu</span>
+            </h2>
+
+            <p>
+                Setelah mengenal budaya, proses pembuatan, dan cerita
+                di balik Aren Musang, kini saatnya ikut mendukung
+                masyarakat lokal dengan membeli produk pilihan mereka.
+            </p>
+
+            <div class="marketplace-flow">
+
+                <div class="flow-item active">
+                    <span>01</span>
+                    <strong>Kenali</strong>
+                    <small>Desa Budaya</small>
+                </div>
+
+                <div class="flow-line"></div>
+
+                <div class="flow-item">
+                    <span>02</span>
+                    <strong>Jelajahi</strong>
+                    <small>Produk Lokal</small>
+                </div>
+
+                <div class="flow-line"></div>
+
+                <div class="flow-item">
+                    <span>03</span>
+                    <strong>Belanja</strong>
+                    <small>Marketplace</small>
+                </div>
+
+            </div>
+
+            <a
+                href="https://id.shp.ee/Unk1u7Lp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="marketplace-button"
+            >
+                🛒 Belanja Produk Aren Musang
+                <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <div class="marketplace-visual">
+
+            <div class="market-circle circle-one"></div>
+            <div class="market-circle circle-two"></div>
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="produk-gula-aren.png"
+                        alt="Produk Gula Aren Musang"
+                    >
+                </div>
+
+                <div class="marketplace-product-info">
+
+                    <span>
+                        PRODUK LOKAL CIBALIUNG
+                    </span>
+
+                    <h3>
+                        Aren Musang
+                    </h3>
+
+                    <p>
+                        Gula Aren Tradisional
+                    </p>
+
+                    <div class="marketplace-product-bottom">
+
+                        <strong>
+                            🍯 Asli & Tradisional
+                        </strong>
+
+                        <span>
+                            ♡
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FINAL CTA
+     ========================================================= -->
+
+<section class="final-cta">
+
+    <div class="cta-decoration cta-left">
+        🌿
+    </div>
+
+    <div class="cta-content">
+
+        <span>
+            CIBALIUNG CULTURE
+        </span>
+
+        <h2>
+            Merawat Tradisi,
+            <br>
+            Menggerakkan Ekonomi.
+        </h2>
+
+        <p>
+            Kenali budayanya. Ceritakan kisahnya.
+            Dukung produk lokalnya.
+        </p>
+
+        <div class="cta-buttons">
+
+            <a href="#proses-gula-aren">
+                Jelajahi Cerita
+            </a>
+
+            <a href="#marketplace" class="cta-outline">
+                Dukung Produk Lokal
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="cta-decoration cta-right">
+        🍃
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     JELAJAHI DESA
+     ========================================================= -->
+
+<section class="map-section" id="jelajah">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Jelajahi Desa
+            </div>
+
+            <h2>
+                Peta Digital Cibaliung
+            </h2>
+
+            <p>
+                Jelajahi titik-titik penting yang berkaitan
+                dengan kehidupan, ekonomi, dan budaya masyarakat.
+            </p>
+
+        </div>
+
+
+        <div class="map reveal">
+
+            <div class="map-title">
+                📍 <strong>Desa Budaya Cibaliung</strong>
+            </div>
+
+
+            <div class="map-point point-one"
+                 onclick="showMapInfo('Area Pertanian')">
+
+                <div class="pin">
+                    <span>🌾</span>
+                </div>
+
+                <label>Area Pertanian</label>
+
+            </div>
+
+
+            <div class="map-point point-two"
+                 onclick="showMapInfo('Sentra Gula Aren')">
+
+                <div class="pin">
+                    <span>🌴</span>
+                </div>
+
+                <label>Sentra Gula Aren</label>
+
+            </div>
+
+
+            <div class="map-point point-three"
+                 onclick="showMapInfo('Kegiatan Budaya')">
+
+                <div class="pin">
+                    <span>🎭</span>
+                </div>
+
+                <label>Kegiatan Budaya</label>
+
+            </div>
+
+
+            <div class="map-point point-four"
+                 onclick="showMapInfo('UMKM Masyarakat')">
+
+                <div class="pin">
+                    <span>🛍️</span>
+                </div>
+
+                <label>UMKM Masyarakat</label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PENELITIAN
+     ========================================================= -->
+
+<section id="penelitian">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div class="section-label">
+                Tentang Penelitian
+            </div>
+
+            <h2>
+                Penelitian yang Menjadi Dasar Website
+            </h2>
+
+        </div>
+
+
+        <div class="research-card reveal">
+
+            <div class="research-quote">
+                “Penelitian ini mengkaji strategi digital marketing
+                berbasis kearifan lokal dalam meningkatkan ketahanan
+                pangan dan ekonomi serta penguatan identitas sosial
+                masyarakat Desa Budaya Cibaliung.”
+            </div>
+
+
+  <div class="research-meta">
+
+    <!-- Data Delis Adestriani -->
+    <div class="research-person">
+
+        <img 
+            src="delis.png"
+            alt="Foto Delis Adestriani"
+            style="
+                width: 8cm;
+                height: 12cm;
+                object-fit: cover;
+                border-radius: 10px;
+            "
+        >
+
+        <div>
+            <strong>
+                Delis Adestriani
+            </strong>
+
+            <span>
+                Tim Peneliti
+            </span>
+        </div>
+
+    </div>
+
+
+    <!-- Data Siti Nurul Fauziah -->
+    <div class="research-person">
+
+        <img 
+            src="siti.png"
+            alt="Foto Siti Nurul Fauziah"
+            style="
+                width: 8cm;
+                height: 12cm;
+                object-fit: cover;
+                border-radius: 10px;
+            "
+        >
+
+        <div>
+            <strong>
+                Siti Nurul Fauziah
+            </strong>
+
+            <span>
+                Tim Peneliti
+            </span>
+        </div>
+
+    </div>
+
+</div>
+
+
+                <div class="research-person">
+
+                    <strong>
+                        Ilmu Sosial Humaniora & Sosiologi
+                    </strong>
+
+                    <span>
+                        SMAN 1 Pandeglang • 2026
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SCAN & DISCOVER -->
+
+        <div class="scan-banner reveal">
+
+            <div>
+
+                <div class="section-label">
+                    FITUR INOVATIF
+                </div>
+
+                <h3>
+                    Scan & Discover
+                </h3>
+
+                <p>
+                    Scan QR pada produk Gula Aren Cibaliung
+                    untuk menemukan cerita di balik produk:
+                    asal produk, petani, proses pembuatan,
+                    budaya, manfaat ekonomi, dan cara membeli.
+                </p>
+
+                <br>
+
+                <button class="btn btn-primary"
+                        onclick="openScanner(event)">
+                    📷 Scan Produk
+                </button>
+
+            </div>
+
+            <div class="qr-visual"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     GALERI PENELITIAN
+========================= -->
+
+<section class="gallery-section">
+
+    <div class="gallery-header">
+        <h2>Galeri Penelitian</h2>
+        <p>Dokumentasi kegiatan dan proses penelitian</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- Foto 1 -->
+        <div class="gallery-item">
+            <img src="penelitian1.png" alt="Kegiatan Penelitian 1" style="
+                width: 32cm;
+                height: 18cm;
+                object-fit: cover;
+                border-radius: 10px;
+            ">
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+            <h3>🌾 CIBALIUNG CULTURE</h3>
+
+            <p>
+                Merawat Tradisi, Menggerakkan Ekonomi.
+                Sebuah ruang digital untuk mengenal
+                budaya dan produk masyarakat Desa Budaya Cibaliung.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Eksplorasi</h3>
+
+            <ul>
+                <li><a href="#tentang">Tentang Desa</a></li>
+                <li><a href="#produk">Produk Lokal</a></li>
+                <li><a href="#kearifan">Kearifan Lokal</a></li>
+                <li><a href="#marketing">Digital Marketing</a></li>
+            </ul>
+        </div>
+
+
+        <div>
+    <h3>Penelitian</h3>
+
+    <div class="peneliti">
+        <div class="orang">
+            <h4>Delis Adestriani</h4>
+        </div>
+
+        <div class="orang">
+            <h4>Siti Nurul Fauziah</h4>
+        </div>
+    </div>
+
+    <ul>
+        <li>SMAN 1 Pandeglang</li>
+        <li>2026</li>
+    </ul>
+</div>
+
+
+    <div class="footer-bottom">
+        © 2026 Cibaliung Culture • Merawat Tradisi, Menggerakkan Ekonomi
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     MODAL PRODUK
+     ========================================================= -->
+
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal"
+                onclick="closeModal('productModal')">
+            ×
+        </button>
+
+        <div class="modal-product-grid">
+
+            <div class="modal-photo" id="modalPhoto"></div>
+
+            <div>
+
+                <div class="section-label">
+                    Produk Lokal Cibaliung
+                </div>
+
+                <h2 id="modalTitle">
+                    Gula Aren
+                </h2>
+
+                <p id="modalDescription"></p>
+
+                <h4>🌿 Proses Pembuatan</h4>
+                <p id="modalProcess"></p>
+
+                <h4>🎭 Nilai Budaya</h4>
+                <p id="modalCulture"></p>
+
+                <h4>💰 Nilai Ekonomi</h4>
+                <p id="modalEconomic"></p>
+
+                <br>
+
+                <button class="btn btn-primary"
+                        onclick="orderProduct()">
+                    🛒 Hubungi Penjual
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     SCANNER MODAL
+     ========================================================= -->
+
+<div class="modal" id="scannerModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal"
+                onclick="closeScanner()">
+            ×
+        </button>
+
+        <div class="section-head" style="margin-bottom:25px;">
+
+            <div class="section-label">
+                Scan & Discover
+            </div>
+
+            <h2>
+                Temukan Cerita Produk
+            </h2>
+
+            <p>
+                Arahkan kamera ke QR produk atau masukkan
+                kode produk secara manual.
+            </p>
+
+        </div>
+
+
+        <video id="scannerVideo"
+               autoplay
+               playsinline>
+        </video>
+
+
+        <div class="scan-status" id="scanStatus">
+            Kamera siap digunakan apabila browser mendukung
+            fitur Barcode Detection.
+        </div>
+
+
+        <input
+            class="scan-input"
+            id="manualCode"
+            placeholder="Contoh kode: CIBALIUNG-AREN"
+        >
+
+
+        <br><br>
+
+        <button class="btn btn-primary"
+                onclick="processManualScan()">
+            🔎 Temukan Produk
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     ========================================================= -->
+
+<script>
+
+    /* =========================================================
+       MOBILE MENU
+       ========================================================= */
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("active");
+        });
+
+    });
+
+
+    /* =========================================================
+       PRODUCT FILTER
+       ========================================================= */
+
+    const filterButtons =
+        document.querySelectorAll(".filter-btn");
+
+    const productCards =
+        document.querySelectorAll(".product-card");
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            filterButtons.forEach(btn =>
+                btn.classList.remove("active")
+            );
+
+            button.classList.add("active");
+
+            const filter = button.dataset.filter;
+
+            productCards.forEach(card => {
+
+                if (
+                    filter === "all" ||
+                    card.dataset.category === filter
+                ) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* =========================================================
+       PRODUCT DATA
+       ========================================================= */
+
+    const products = {
+
+        gula: {
+
+            title: "Gula Aren",
+
+            description:
+                "Produk olahan nira aren yang dibuat melalui proses tradisional masyarakat lokal Cibaliung.",
+
+            process:
+                "Nira dikumpulkan dari pohon aren kemudian melalui proses pengolahan dan pemasakan hingga menghasilkan gula aren.",
+
+            culture:
+                "Pengolahan aren menjadi bagian dari pengetahuan lokal dan kehidupan masyarakat yang diwariskan antargenerasi.",
+
+            economic:
+                "Memiliki peluang untuk menjadi produk unggulan desa apabila dikembangkan melalui kemasan, branding, storytelling, dan pemasaran digital.",
+
+            image:
+                "gula-aren.png"
+
+        },
+
+        lahang: {
+
+            title: "Lahang",
+
+            description:
+                "Minuman tradisional berbahan dasar nira aren yang memiliki hubungan erat dengan kehidupan masyarakat lokal.",
+
+            process:
+                "Lahang diperoleh dari nira aren yang dikumpulkan oleh masyarakat dari pohon aren.",
+
+            culture:
+                "Lahang menjadi salah satu contoh pemanfaatan sumber daya alam yang dekat dengan kehidupan masyarakat.",
+
+            economic:
+                "Berpotensi dikembangkan sebagai produk kuliner lokal dengan pengemasan dan promosi yang sesuai.",
+
+            image:
+                "lahang.png"
+
+        },
+
+        pangan: {
+
+            title: "Produk Pangan Lokal",
+
+            description:
+                "Berbagai hasil pertanian dan produk pangan masyarakat Desa Budaya Cibaliung.",
+
+            process:
+                "Produk dihasilkan melalui aktivitas pertanian dan pengolahan bahan pangan oleh masyarakat.",
+
+            culture:
+                "Pangan lokal mencerminkan hubungan masyarakat dengan lingkungan serta pengetahuan yang berkembang secara turun-temurun.",
+
+            economic:
+                "Pangan lokal dapat menjadi bagian dari penguatan ekonomi masyarakat melalui pemasaran digital dan pengembangan identitas produk.",
+
+            image:
+                "pangan-lokal.png"
+
+        }
+
+    };
+
+
+    /* =========================================================
+       OPEN PRODUCT
+       ========================================================= */
+
+    function openProduct(productId) {
+
+        const product = products[productId];
+
+        document.getElementById("modalTitle").textContent =
+            product.title;
+
+        document.getElementById("modalDescription").textContent =
+            product.description;
+
+        document.getElementById("modalProcess").textContent =
+            product.process;
+
+        document.getElementById("modalCulture").textContent =
+            product.culture;
+
+        document.getElementById("modalEconomic").textContent =
+            product.economic;
+
+        document.getElementById("modalPhoto").style.background =
+            `url('${product.image}') center/cover, linear-gradient(135deg,#71966f,#855c35)`;
+
+        document.getElementById("productModal")
+            .classList.add("active");
+
+    }
+
+
+    /* =========================================================
+       CLOSE MODAL
+       ========================================================= */
+
+    function closeModal(id) {
+
+        document
+            .getElementById(id)
+            .classList.remove("active");
+
+    }
+
+
+    /* =========================================================
+       ORDER PRODUCT
+       ========================================================= */
+
+    function orderProduct() {
+
+        const message =
+            "Halo, saya tertarik dengan produk lokal Cibaliung. Saya ingin mendapatkan informasi mengenai produk dan cara pemesanannya.";
+
+        alert(
+            "Fitur pemesanan siap dihubungkan ke WhatsApp.\n\n" +
+            message
+        );
+
+    }
+
+
+    /* =========================================================
+       MAP INFORMATION
+       ========================================================= */
+
+    function showMapInfo(location) {
+
+        alert(
+            "📍 " + location +
+            "\n\nBagian ini dapat dikembangkan menjadi halaman informasi lengkap mengenai lokasi tersebut."
+        );
+
+    }
+
+
+    /* =========================================================
+       SCROLL REVEAL
+       ========================================================= */
+
+    const revealElements =
+        document.querySelectorAll(".reveal");
+
+    const observer =
+        new IntersectionObserver(
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("visible");
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: .12
+            }
+        );
+
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
+
+
+    /* =========================================================
+       SCANNER
+       ========================================================= */
+
+    let scannerStream = null;
+    let barcodeDetector = null;
+    let scanning = false;
+
+    async function openScanner(event) {
+
+        if (event) {
+            event.preventDefault();
+        }
+
+        document
+            .getElementById("scannerModal")
+            .classList.add("active");
+
+        const video =
+            document.getElementById("scannerVideo");
+
+        const status =
+            document.getElementById("scanStatus");
+
+        try {
+
+            scannerStream =
+                await navigator.mediaDevices.getUserMedia({
+                    video: {
+                        facingMode: {
+                            ideal: "environment"
+                        }
+                    }
+                });
+
+            video.srcObject = scannerStream;
+
+            if ("BarcodeDetector" in window) {
+
+                barcodeDetector =
+                    new BarcodeDetector({
+                        formats: [
+                            "qr_code"
+                        ]
+                    });
+
+                scanning = true;
+
+                status.textContent =
+                    "Kamera aktif. Arahkan kamera ke QR produk.";
+
+                scanQRCode();
+
+            } else {
+
+                status.textContent =
+                    "Browser ini belum mendukung pembacaan QR otomatis. Gunakan kode manual di bawah.";
+
+            }
+
+        } catch (error) {
+
+            status.textContent =
+                "Kamera tidak dapat digunakan. Silakan masukkan kode produk secara manual.";
+
+        }
+
+    }
+
+
+    /* =========================================================
+       QR CODE DETECTION
+       ========================================================= */
+
+    async function scanQRCode() {
+
+        if (!scanning) return;
+
+        const video =
+            document.getElementById("scannerVideo");
+
+        try {
+
+            const codes =
+                await barcodeDetector.detect(video);
+
+            if (codes.length > 0) {
+
+                const value =
+                    codes[0].rawValue;
+
+                handleScanResult(value);
+
+                return;
+
+            }
+
+        } catch (error) {
+            console.log(error);
+        }
+
+        requestAnimationFrame(scanQRCode);
+
+    }
+
+
+    /* =========================================================
+       MANUAL SCAN
+       ========================================================= */
+
+    function processManualScan() {
+
+        const code =
+            document
+                .getElementById("manualCode")
+                .value
+                .trim()
+                .toUpperCase();
+
+        if (!code) {
+
+            alert(
+                "Masukkan kode produk terlebih dahulu."
+            );
+
+            return;
+
+        }
+
+        handleScanResult(code);
+
+    }
+
+
+    /* =========================================================
+       SCAN RESULT
+       ========================================================= */
+
+    function handleScanResult(code) {
+
+        closeScanner();
+
+        if (
+            code.includes("AREN") ||
+            code.includes("CIBALIUNG")
+        ) {
+
+            setTimeout(() => {
+
+                openProduct("gula");
+
+                alert(
+                    "🌴 GULA AREN CIBALIUNG\n\n" +
+                    "Bukan sekadar produk, tetapi bagian dari kehidupan masyarakat."
+                );
+
+            }, 300);
+
+        } else {
+
+            alert(
+                "Produk belum ditemukan.\n\n" +
+                "Kode: " + code
+            );
+
+        }
+
+    }
+
+
+    /* =========================================================
+       CLOSE SCANNER
+       ========================================================= */
+
+    function closeScanner() {
+
+        scanning = false;
+
+        if (scannerStream) {
+
+            scannerStream
+                .getTracks()
+                .forEach(track => track.stop());
+
+            scannerStream = null;
+
+        }
+
+        document
+            .getElementById("scannerModal")
+            .classList.remove("active");
+
+    }
+
+
+    /* =========================================================
+       CLOSE MODAL WHEN CLICKING OUTSIDE
+       ========================================================= */
+
+    document.querySelectorAll(".modal")
+        .forEach(modal => {
+
+            modal.addEventListener("click", event => {
+
+                if (event.target === modal) {
+
+                    modal.classList.remove("active");
+
+                }
+
+            });
+
+        });
+
+
+    /* =========================================================
+       ESCAPE KEY
+       ========================================================= */
+
+    document.addEventListener("keydown", event => {
+
+        if (event.key === "Escape") {
+
+            document
+                .querySelectorAll(".modal")
+                .forEach(modal => {
+                    modal.classList.remove("active");
+                });
+
+            closeScanner();
+
+        }
+
+    });
+
+
+    /* =========================================================
+       SMOOTH NAVIGATION
+       ========================================================= */
+
+    document
+        .querySelectorAll('a[href^="#"]')
+        .forEach(anchor => {
+
+            anchor.addEventListener("click", function(event) {
+
+                const targetId =
+                    this.getAttribute("href");
+
+                if (
+                    targetId &&
+                    targetId !== "#"
+                ) {
+
+                    const target =
+                        document.querySelector(targetId);
+
+                    if (target) {
+
+                        event.preventDefault();
+
+                        target.scrollIntoView({
+                            behavior: "smooth"
+                        });
+
+                    }
+
+                }
+
+            });
+
+        });
+
+</script>
+
+</body>
+</html>
